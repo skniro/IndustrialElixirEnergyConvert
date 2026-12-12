@@ -36,7 +36,7 @@
   "depends": {
     "fabricloader": ">=0.18.0",
     "fabric-api": "*",
-    "minecraft": "26.3.x",
+    "minecraft": "26.4.x",
     "industrial_elixir": "*"
   }
 }
